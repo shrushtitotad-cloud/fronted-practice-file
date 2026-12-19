@@ -1,0 +1,15 @@
+let number = 371
+let sum = 0
+let rem = 0
+let temp = num
+while(num != 0){
+    rem = number % 10;
+    sum = sum + rem*rem*rem
+    number = Math.floor(num/10)
+}
+if(sum == temp){
+    console.log("Armstrong Number")
+}
+else{
+    console.log("Not Armstrong Number")
+}
